@@ -1,6 +1,7 @@
 # Python code to generate passwords based on requirements.
 #
-# (C) Copyright 2026 - Aravind A - All Rights Reserved.
+# LICENSE                :     Apache 2.0 
+# (C) Copyright 2026 - Aravind A - All Rights Reserved.          
 
 import sys
 import secrets
