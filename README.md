@@ -26,10 +26,17 @@ python3 ./genpasswd.py
 
 That's it!
 
+## Demonstration
+
+This is a screenshot of the script running successfully (on Windows) and generating password with the required conditions satisfied:
+
+![Screenshot of the script running on Windows](images/screenshot.jpg)
+
 ## Contact
 
 For technical clarifications please drop a mail to: aravindum333@gmail.com 
 
 Yours respectfully,
+
 Aravind A (S/O Sindhu)
 
