@@ -69,6 +69,7 @@ def main():
           sys.exit(1)
 
      # Asking the requirements the password should have. 
+     print("")
      need_lower_case = ask_yes_no_question("[?] Do you need lower case characters (yes/no): ")
      need_upper_case = ask_yes_no_question("[?] Do you need upper case characters (yes/no): ")
      need_digits = ask_yes_no_question("[?] Do you need digits (yes/no): ")
@@ -98,9 +99,17 @@ def main():
           character_pool += string.digits
           generated_passwd += [secrets.choice(string.digits)] # <- We need atleast one digit. 
 
+     print("")
+
+     # If character pool is empty then we cannot do anything!
+     if len(character_pool) == 0:
+          print("[!] Cannot generate password as character pool is empty!")
+          print("    Exiting without generating password...\n")
+          sys.exit(1)
+
      # Now we check for a logic error. 
      if length < len(generated_passwd):
-          print(f"\n[!] It's impossible to generate the password of required length: {length} "
+          print(f"[!] It's impossible to generate the password of required length: {length} "
                 "with the character requirements provided!")
           print("    Exiting without generating password...\n")
           sys.exit(1)
@@ -115,7 +124,6 @@ def main():
      secrets.SystemRandom().shuffle(generated_passwd)
 
      # Printing the password out...
-     print("\n")
      print(f"[*] Successfully generated password with requirements: {''.join(generated_passwd)} \n")
 
      # Success!
